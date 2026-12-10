@@ -96,6 +96,16 @@ Plotted from [`logs/2025-12-09_17-05-20.bin`](logs/2025-12-09_17-05-20.bin) with
 
 Fly within local regulations, away from people, with a working failsafe. Bench-test with the propeller removed.
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-flight-test-lab/main/docs/banner.png" alt="ArduPilot Flight Test Lab"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab">ArduPilot Flight Test Lab</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/adsb-sky-monitor"><img src="https://raw.githubusercontent.com/Prateek-elec/adsb-sky-monitor/main/docs/banner.png" alt="ADS-B Sky Monitor"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/adsb-sky-monitor">ADS-B Sky Monitor</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar

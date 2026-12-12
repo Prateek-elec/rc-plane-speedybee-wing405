@@ -96,6 +96,25 @@ Plotted from [`logs/2025-12-09_17-05-20.bin`](logs/2025-12-09_17-05-20.bin) with
 
 Fly within local regulations, away from people, with a working failsafe. Bench-test with the propeller removed.
 
+## Applications
+
+- Building a scratch fixed-wing with an autopilot
+- Reference parameters for SpeedyBee F405 Wing on ArduPlane
+- Learning autonomous flight modes: FBWA, cruise, auto missions
+
+## FAQ
+
+<details><summary><b>Why ArduPlane instead of INAV?</b></summary>
+
+ArduPlane gives full mission planning, auto-tune and logging; the F405 Wing supports both.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **SpeedyBee F405 Wing ArduPilot** · **ArduPlane build** · **scratch built RC plane** · **fixed wing autopilot** · **F405 Wing parameters**.
+
+
 ## More projects
 
 <table>
